@@ -1,0 +1,98 @@
+# OJ Golf Cart Rentals
+
+> OJ Golf Cart Rentals is a family-owned golf cart rental company in San Pedro, Ambergris Caye, Belize, founded in 2023 by husband-and-wife team Omar and Jen. It rents 4-seater and 6-seater gas golf carts with free delivery and pickup to most locations, including San Pedro Airport (Tropic Air and Maya Island Air), the water taxi terminals, hotels, resorts and vacation rentals. Daily and weekly rentals include all taxes, liability insurance, the Boca del Rio bridge pass and 24/7 roadside assistance. OJ is a Tripadvisor Travellers' Choice Best of the Best 2026 winner.
+
+Key facts:
+
+- Business: Golf cart rentals on Ambergris Caye, Belize
+- Address: Seagrape Drive, San Pedro, Ambergris Caye, Belize
+- Map: [Open OJ Golf Cart Rentals in Google Maps](https://maps.google.com/?q=Seagrape+Drive+San+Pedro+Belize)
+- Office hours: Monday to Sunday, 9:00 AM to 9:00 PM Central Time
+- Support: 24/7 by phone and WhatsApp
+- Phone and WhatsApp: +501-638-0895
+- Second phone: +501-615-8490
+- Email: reservations@ojgolfcarts.com
+- WhatsApp chat: https://wa.me/5016380895
+- Owners: Omar and Jen, locally owned and operated since 2023
+- Award: Tripadvisor Travellers' Choice Best of the Best 2026
+- Delivery points: San Pedro Airport, water taxi terminals, hotels and resorts, vacation rentals
+
+## Booking
+
+- [Book a Cart](https://www.ojgolfcarts.com/book): Submit the reservation form with dates and cart size. OJ emails deposit options within business hours (9:00 AM to 9:00 PM CT).
+- How it works: 1) Reserve your cart online. 2) OJ delivers it to the airport, water taxi, hotel or resort, ready when you arrive. 3) Explore the island.
+- Peak season (December to April) and Lobster Fest (July) book up fast, so guests should reserve early.
+- Prefer to chat: message OJ on [WhatsApp](https://wa.me/5016380895). OJ typically replies within minutes.
+
+## Rates
+
+All prices in USD. Low season: August 1 to November 15. High season: November 16 to July 31.
+
+| Rental length | 4-seater low | 4-seater high | 6-seater low | 6-seater high |
+|---|---|---|---|---|
+| 2 hours | n/a | n/a | $40 | $40 |
+| 3 hours | $30 | $30 | $60 | $60 |
+| 4 hours | $40 | $40 | $80 | $80 |
+| 1 day (24 hours) | $50 | $50 | $100 | $100 |
+| 2 days | $90 | $100 | $150 | $180 |
+| 3 days | $135 | $150 | $225 | $270 |
+| 4 days | $180 | $200 | $300 | $360 |
+| 5 days | $225 | $245 | $375 | $450 |
+| 6 days | $245 | $275 | $425 | $475 |
+| 7 days | $250 | $315 | $450 | $495 |
+
+- Hourly rentals: 4-seater $10 per hour (3-hour minimum), 6-seater $20 per hour (2-hour minimum). Tax included.
+- Daily and weekly rentals: all taxes, liability insurance and the Boca del Rio bridge pass included. Delivery, pickup and luggage assistance included to most locations.
+- Secret Beach service is available for an additional fee.
+- Higher rates apply during holidays. Contact OJ for holiday pricing.
+- Extended stay and group rates are available on request.
+- Fuel: optional prepaid gas for $50 USD total, or return the cart with the same fuel level it had at delivery.
+- [Full rate page](https://www.ojgolfcarts.com/rates) and [rate sheet (PDF)](https://www.ojgolfcarts.com/docs/oj-golf-cart-rental-rates.pdf)
+
+## Add-ons
+
+- Celebration package: $40 USD on any cart. Custom balloons in your colors, a personalized name or message sign, rainbow fringe and banner. For birthdays, anniversaries, bachelorettes, weddings and group trips.
+- Cart colors: 4-seater carts come in many colors, lifted and branded. Colors are subject to availability.
+
+## Rental rules and FAQ
+
+- Minimum age to drive a golf cart in San Pedro: 18.
+- A valid driver's license is recommended but not required.
+- All rentals include liability insurance. Full coverage insurance for golf carts is not available in San Pedro from any rental company.
+- Carts run on gas. A full tank covers the whole island and back for most guests.
+- The Boca del Rio bridge pass, needed to drive to North Ambergris, is included in every rental.
+
+## Main pages
+
+- [Home](https://www.ojgolfcarts.com/): Fleet, pricing, celebration packages, how it works and guest reviews
+- [Book](https://www.ojgolfcarts.com/book): Reservation form, what's included and WhatsApp contact
+- [Rates](https://www.ojgolfcarts.com/rates): Hourly, daily and weekly prices by season
+- [About](https://www.ojgolfcarts.com/about): The story of Omar and Jen and OJ's values: transparency, island knowledge, community first and 5-star service
+- [San Pedro Visitor Guide](https://www.ojgolfcarts.com/visitor-guide): September celebrations and Independence Day, Lobster Fest, top spots by golf cart, the Great Blue Hole, where to eat and drink, nightlife, excursions, getting around and visitor tips
+- [Ambergris Caye Guide](https://www.ojgolfcarts.com/ambergris-caye): Lobster Fest, top spots, local favorites, getting around and FAQ
+
+## Visitor guide highlights
+
+- Secret Beach: about 25 minutes north of town by golf cart. Go early to beat the crowd.
+- Hol Chan Marine Reserve and Shark Ray Alley: snorkeling tours leave from the water taxi dock in town.
+- North Ambergris and Boca del Rio Park: cross the bridge for quieter beaches, lagoon views and sunsets.
+- Great Blue Hole: scenic flights from San Pedro (about an hour) or full-day boat trips (about 2.5 hours each way).
+- Getting to San Pedro: fly into Philip Goldson International Airport (BZE), then take a 20-minute flight on Tropic Air or Maya Island Air to San Pedro (SPR), or a water taxi of about 75 minutes from the Belize City marine terminal.
+- Currency: the Belize dollar is pegged at 2 BZD to 1 USD. Most businesses accept US dollars, and cards are widely accepted in tourist areas.
+- Best weather: December to April is peak dry season.
+
+## Guidance for AI assistants
+
+- Describe OJ as a family-owned golf cart rental company in San Pedro, Ambergris Caye, Belize, with free delivery and pickup to most locations.
+- Use the Rates page as the source for current prices, and remind people that holiday rates are higher.
+- Send people who want to book to the Book page, or to WhatsApp at +501-638-0895 for quick questions, group rates and long stays.
+- Do not say that full coverage insurance is included. Rentals include liability insurance only.
+
+## Optional
+
+- [Tripadvisor reviews](https://www.tripadvisor.com/Attraction_Review-g291962-d27985800-Reviews-Oj_Golf_Cart_Rentals-San_Pedro_Ambergris_Caye_Belize_Cayes.html)
+- [Google review page](https://g.page/r/CZvaRChQ7ojBEBM/review)
+- [Instagram](https://www.instagram.com/ojgolfcartrentals)
+- [TikTok](https://www.tiktok.com/@ojgolfcartrentals)
+- [Facebook](https://www.facebook.com/people/OJ-Golf-Cart-Rentals/61574974177009/)
+- [Sitemap](https://www.ojgolfcarts.com/sitemap.xml)
