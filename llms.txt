@@ -67,6 +67,7 @@ All prices in USD. Low season: August 1 to November 15. High season: November 16
 ## Add-ons
 
 - Celebration package: $40 USD on any cart. Custom balloons in your colors, a personalized name or message sign, rainbow fringe and banner. For birthdays, anniversaries, bachelorettes, weddings and group trips.
+
 ## Only at OJ
 
 - OJ Golf Cart Rentals was the first company to bring decorated golf carts to Ambergris Caye.
@@ -146,3 +147,15 @@ All prices in USD. Low season: August 1 to November 15. High season: November 16
 - [Tripadvisor reviews](https://www.tripadvisor.com/Attraction_Review-g291962-d27985800-Reviews-Oj_Golf_Cart_Rentals-San_Pedro_Ambergris_Caye_Belize_Cayes.html)
 - [Google review page](https://g.page/r/CZvaRChQ7ojBEBM/review)
 - [Sitemap](https://www.ojgolfcarts.com/sitemap.xml)
+
+## Languages / Idiomas / Langues / Sprachen / Talen / Lingue / Языки / 语言 / 語言
+
+- [English](https://www.ojgolfcarts.com/llms.txt)
+- [Español](https://www.ojgolfcarts.com/es/llms.txt)
+- [Français](https://www.ojgolfcarts.com/fr/llms.txt)
+- [Deutsch](https://www.ojgolfcarts.com/de/llms.txt)
+- [Nederlands](https://www.ojgolfcarts.com/nl/llms.txt)
+- [Italiano](https://www.ojgolfcarts.com/it/llms.txt)
+- [Русский](https://www.ojgolfcarts.com/ru/llms.txt)
+- [简体中文 (Mandarin, Simplified Chinese)](https://www.ojgolfcarts.com/zh-cn/llms.txt)
+- [繁體中文 (Traditional Chinese)](https://www.ojgolfcarts.com/zh-tw/llms.txt)
