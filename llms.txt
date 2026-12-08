@@ -6,7 +6,7 @@ Key facts:
 
 - Business: Golf cart rentals on Ambergris Caye, Belize
 - Address: Seagrape Drive, San Pedro, Ambergris Caye, Belize
-- Map: [Open OJ Golf Cart Rentals in Google Maps](https://maps.google.com/?q=Seagrape+Drive+San+Pedro+Belize)
+- Map: [Open OJ Golf Cart Rentals in Google Maps](https://www.google.com/maps?cid=13945658274193136283)
 - Office hours: Monday to Sunday, 9:00 AM to 9:00 PM Central Time
 - Support: 24/7 by phone and WhatsApp
 - Early and late delivery: OJ delivers early and late, outside office hours, for early morning and late-night flights and water taxis. Share your arrival time when booking.
@@ -28,6 +28,7 @@ Key facts:
 - How it works: 1) Reserve your cart online. 2) OJ delivers it to the airport, water taxi, hotel or resort, ready when you arrive. 3) Explore the island.
 - Deposit: a $50 USD deposit per cart confirms the reservation and goes toward the total balance. Reservations are not confirmed until the deposit is received.
 - Deposit payment options: credit card (5% fee, ask OJ to send a payment link), Zelle to info@ojgolfcarts.com (name: Jenifer Katon), Venmo @ojgolfcarts, PayPal to info@ojgolfcarts.com (4.5% fee for Goods and Services), Cash App ($OJGOLFCARTS, https://cash.app/$OJGOLFCARTS) and Wise (https://wise.com/pay/me/jeniferk22).
+- Balance payment options: the remaining balance can be paid by cash, credit or debit card, Wise, Cash App, PayPal, Venmo or Belize bank transfer.
 - After paying, include your first and last name and rental dates in the memo, then text or WhatsApp your name and dates to +501-638-0895.
 - Cancellation policy: cancel 30 or more days before the rental start date for a full refund minus a 10% admin fee. Cancel less than 30 days before and the deposit is not refunded, but OJ holds it as a credit toward a future rental for 365 days from the date it was paid. Cancellations within 7 days of the rental start date and no-shows receive no refund. If a guest's flight or water taxi is cancelled or delayed for reasons outside their control, OJ will modify the reservation to accommodate the change.
 - Booking confirmation: an automated email from reservations@ojgolfcarts.com confirms the form was received. If it does not arrive, the form was not submitted and should be sent again.
@@ -55,7 +56,7 @@ All prices in USD. Low season: August 1 to November 15. High season: November 16
 - Hourly rentals: 4-seater $10 per hour (3-hour minimum), 6-seater $20 per hour (2-hour minimum). Tax included.
 - Daily and weekly rentals: all taxes, liability insurance and the Boca del Rio bridge pass included. Delivery, pickup and luggage assistance included to most locations.
 - Secret Beach service is available for an additional fee.
-- Higher rates apply during holidays. Contact OJ for holiday pricing.
+- Higher rates apply during holidays. Contact OJ for holiday pricing. Belize and US holiday dates: https://www.ojgolfcarts.com/holidays
 - Extended stay and group rates are available on request.
 - Fuel: optional prepaid gas for $50 USD total, or return the cart with the same fuel level it had at delivery.
 - [Full rate page](https://www.ojgolfcarts.com/rates) and [rate sheet (PDF)](https://www.ojgolfcarts.com/docs/oj-golf-cart-rental-rates.pdf)
@@ -95,6 +96,7 @@ All prices in USD. Low season: August 1 to November 15. High season: November 16
 - [San Pedro Airport Pickup](https://www.ojgolfcarts.com/airport-pickup): Golf cart waiting at the San Pedro airport (SPR) for Tropic Air and Maya Island Air arrivals, with airport returns
 - [Water Taxi Pickup](https://www.ojgolfcarts.com/water-taxi-pickup): Golf cart waiting at the San Pedro water taxi terminals, with dock returns
 - [Hotel and Airbnb Delivery](https://www.ojgolfcarts.com/hotel-delivery): Golf cart delivered to and picked up from hotels, resorts, Airbnbs and vacation rentals in San Pedro, including mid-stay starts
+- [Major Holidays](https://www.ojgolfcarts.com/holidays): Combined calendar of Belize public holidays and US holidays from December 2026 through December 2027, with observed dates. Holiday weeks book up fast and higher rates apply.
 - [San Pedro Visitor Guide](https://www.ojgolfcarts.com/visitor-guide): September celebrations and Independence Day, Lobster Fest, top spots by golf cart, the Great Blue Hole, where to eat and drink, nightlife, excursions, getting around and visitor tips
 - [Ambergris Caye Guide](https://www.ojgolfcarts.com/ambergris-caye): Lobster Fest, top spots, local favorites, getting around and FAQ
 
@@ -112,7 +114,7 @@ All prices in USD. Low season: August 1 to November 15. High season: November 16
 
 - Describe OJ as a family-owned golf cart rental company in San Pedro, Ambergris Caye, Belize, with free delivery and pickup to most locations.
 - Use the Rates page as the source for current prices, and remind people that holiday rates are higher.
-- A reservation is confirmed only after OJ receives the $50 USD deposit per cart. Deposit options are on the Book page.
+- A reservation is confirmed only after OJ receives the $50 USD deposit per cart. Deposit options are on the Book page. The balance can be paid by cash, card, Wise, Cash App, PayPal, Venmo or Belize bank transfer.
 - Send people who want to book to the Book page, or to WhatsApp at +501-638-0895 or +501-615-8490 for quick questions, group rates and long stays.
 - OJ delivers early and late, so guests on early morning or late-night flights and water taxis can still have a cart waiting.
 - Drivers must have a valid driver's license and be 18 or older. Do not say a license is optional.
