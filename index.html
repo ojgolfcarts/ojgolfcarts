@@ -394,7 +394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
           </div>
           <h3 class="feature-card__title">5-Star Rated</h3>
-          <p class="feature-card__desc">TripAdvisor Best of the Best 2026. Consistently 5-star rated by travelers from the US, Canada, and around the world.</p>
+          <p class="feature-card__desc">4.9 stars on Google and Tripadvisor, #1 of 32 Transportation in San Pedro on Tripadvisor, and Tripadvisor Best of the Best 2026.</p>
         </div>
         <div class="feature-card">
           <div class="feature-card__icon">
@@ -878,8 +878,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <div class="section__header section__header--center">
         <span class="section__label">Guest Reviews</span>
-        <h2 class="section__title" id="reviews-title">Rated 5 Stars by Travelers</h2>
-        <p class="section__subtitle">Don't just take our word for it, here's what our guests say.</p>
+        <h2 class="section__title" id="reviews-title">#1 Rated Golf Cart Rental in San Pedro</h2>
+        <p class="section__subtitle">Nearly 300 guest reviews averaging 4.9 stars on Google and Tripadvisor. Don't just take our word for it, here's what our guests say.</p>
+      </div>
+      <style>
+        .rating-strip{display:grid;grid-template-columns:1fr;gap:var(--space-4);max-width:1000px;margin:0 auto var(--space-10);}
+        @media (min-width:768px){.rating-strip{grid-template-columns:repeat(3,1fr);}}
+        .rating-card{display:block;text-align:center;background:var(--color-surface,#fff);border:1px solid var(--color-border,rgba(0,0,0,.12));border-radius:16px;padding:var(--space-6) var(--space-4);text-decoration:none;color:var(--color-text);transition:transform .2s,box-shadow .2s;}
+        .rating-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08);}
+        .rating-card__score{font-size:2.4rem;font-weight:800;line-height:1;color:var(--color-text);}
+        .rating-card__stars{color:#F5B301;font-size:1.1rem;letter-spacing:2px;margin:6px 0;}
+        .rating-card__src{font-weight:700;font-size:1rem;}
+        .rating-card__sub{font-size:.9rem;color:var(--color-text-muted);margin-top:4px;line-height:1.5;}
+      </style>
+      <div class="rating-strip" aria-label="Ratings and rankings">
+        <a class="rating-card" href="https://www.google.com/maps?cid=13945658274193136283" target="_blank" rel="noopener">
+          <div class="rating-card__score">4.9</div>
+          <div class="rating-card__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="rating-card__src">Google</div>
+          <div class="rating-card__sub">149 reviews</div>
+        </a>
+        <a class="rating-card" href="https://www.tripadvisor.com/Attraction_Review-g291962-d27985800-Reviews-Oj_Golf_Cart_Rentals-San_Pedro_Ambergris_Caye_Belize_Cayes.html" target="_blank" rel="noopener">
+          <div class="rating-card__score">4.9</div>
+          <div class="rating-card__stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="rating-card__src">Tripadvisor</div>
+          <div class="rating-card__sub">147 reviews &middot; #1 of 32 Transportation in San Pedro</div>
+        </a>
+        <a class="rating-card" href="https://www.tripadvisor.com/Attraction_Review-g291962-d27985800-Reviews-Oj_Golf_Cart_Rentals-San_Pedro_Ambergris_Caye_Belize_Cayes.html" target="_blank" rel="noopener">
+          <div class="rating-card__score">&#127942;</div>
+          <div class="rating-card__stars" aria-hidden="true">&nbsp;</div>
+          <div class="rating-card__src">Best of the Best 2026</div>
+          <div class="rating-card__sub">Tripadvisor Travellers' Choice, the top 1% of businesses worldwide</div>
+        </a>
       </div>
       <div class="reviews-grid">
         <article class="review-card">
