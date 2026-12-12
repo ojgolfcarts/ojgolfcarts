@@ -1566,6 +1566,8 @@
 .rates-notes__title { font-size: var(--text-sm); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--color-primary); margin: 0 0 var(--space-2); }
 .rates-notes p, .rates-notes__fuel p { font-size: var(--text-sm); color: var(--color-text); margin: 0 0 var(--space-1); max-width: none; }
 .rates-card__delivery { text-align: center; font-size: var(--text-sm); color: var(--color-text); margin: var(--space-5) auto 0; padding: 0 var(--space-6); max-width: none; }
+.rates-card__insurance { text-align: center; font-size: var(--text-sm); color: var(--color-text); margin: var(--space-5) var(--space-6) 0; padding: var(--space-3) var(--space-4); border: 1.5px solid #167A82; border-radius: var(--radius-lg); background: #fff; max-width: none; }
+.rates-card__insurance strong:first-child { color: #167A82; text-transform: uppercase; letter-spacing: 0.03em; }
 .rates-holiday {
   display: flex; flex-direction: column; align-items: center; gap: var(--space-1);
   background: #E8B654; color: #1A1A18; border-radius: var(--radius-lg);
