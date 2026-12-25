@@ -1,0 +1,71 @@
+/* Micro-interactions, used with js/micro.js */
+.mi { --mi-ease: cubic-bezier(.2, .8, .2, 1); }
+.mi-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Arrow relay, lift and tilt */
+.mi-chip { position: relative; flex: none; display: inline-grid; place-items: center; overflow: hidden; width: 1.7em; height: 1.7em; margin-block: -.3em; margin-inline: .15em -.5em; border-radius: 999px; background: var(--mi-chip-bg); color: var(--mi-chip-fg); }
+.mi-chip svg { grid-area: 1 / 1; width: 1.05em; height: 1.05em; transition: transform .45s var(--mi-ease); }
+.mi-relay .mi-chip svg + svg { transform: translateX(-190%); }
+.mi-relay.mi-on .mi-chip svg { transform: translateX(190%); }
+.mi-relay.mi-on .mi-chip svg + svg { transform: none; transition-delay: .07s; }
+.mi-tilt.mi-on { transform: translateY(-3px); }
+.mi-tilt.mi-on .mi-chip svg { transform: rotate(-45deg); }
+
+/* Letter roll */
+.mi-roll { display: inline-block; position: relative; top: -2px; }
+.mi-letters > span { pointer-events: none; }
+.mi-letters { display: inline-flex; overflow: hidden; line-height: 1.4; vertical-align: bottom; }
+.mi-letters > span { position: relative; display: block; transition: transform .4s var(--mi-ease); transition-delay: calc(var(--i) * 18ms); }
+.mi-letters > span::after { content: attr(data-c); position: absolute; left: 0; top: 100%; }
+.mi-on > .mi-letters > span { transform: translateY(-100%); }
+
+/* Square fill */
+.mi-fill { position: relative; isolation: isolate; overflow: hidden; }
+.mi-fill::before { content: ""; position: absolute; inset: -2px; z-index: -1; background: var(--mi-fill); clip-path: inset(50% 86% 50% 10% round 4px); transition: clip-path .45s var(--mi-ease); }
+.mi-fill.mi-on::before { clip-path: inset(0 0 0 0 round 4px); }
+
+/* Tracing line */
+.mi-trace { position: relative; }
+.mi-line { position: absolute; inset: -3px; pointer-events: none; }
+.mi-line svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.mi-line rect { width: calc(100% - 2px); height: calc(100% - 2px); fill: none; stroke: var(--mi-trace); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset .8s var(--mi-ease), opacity .2s; }
+.mi-trace.mi-on .mi-line rect { stroke-dashoffset: 0; opacity: 1; }
+
+/* Brackets */
+.mi-brackets { position: relative; }
+.mi-corners { --c: var(--mi-corner); position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: inset .4s var(--mi-ease), opacity .2s;
+  background: linear-gradient(var(--c) 0 0) 0 0 / 16px 2px, linear-gradient(var(--c) 0 0) 0 0 / 2px 16px, linear-gradient(var(--c) 0 0) 100% 0 / 16px 2px, linear-gradient(var(--c) 0 0) 100% 0 / 2px 16px, linear-gradient(var(--c) 0 0) 0 100% / 16px 2px, linear-gradient(var(--c) 0 0) 0 100% / 2px 16px, linear-gradient(var(--c) 0 0) 100% 100% / 16px 2px, linear-gradient(var(--c) 0 0) 100% 100% / 2px 16px;
+  background-repeat: no-repeat; }
+.mi-brackets.mi-on .mi-corners { inset: 12px; opacity: 1; }
+
+/* To Sent */
+.mi-sent { overflow: hidden; justify-content: center; transition: width .4s cubic-bezier(.2, .8, .2, 1), background .2s; }
+.mi-done { display: inline-flex; align-items: center; gap: .4em; animation: mi-rise .35s cubic-bezier(.2, .8, .2, 1); }
+.mi-done svg { width: 1.15em; height: 1.15em; }
+@keyframes mi-rise { from { transform: translateY(80%); opacity: 0; } }
+
+/* Selection hop */
+.mi-icon { display: inline-block; }
+.mi-hop:not(:has(.mi-icon)), .mi-hop .mi-icon { animation: mi-hop .5s cubic-bezier(.3, .7, .3, 1); }
+@keyframes mi-hop { 0%, 100% { transform: none; } 35% { transform: translateY(-9px); } 65% { transform: translateY(2px); } 82% { transform: translateY(-2px); } }
+
+/* Plus to cross */
+.mi-plus:is(summary) { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.mi-plus:is(summary)::-webkit-details-marker { display: none; }
+span.mi-plus { flex: none; width: 16px; height: 16px; color: var(--mi-corner); background: linear-gradient(currentColor 0 0) center / 100% 2px no-repeat, linear-gradient(currentColor 0 0) center / 2px 100% no-repeat; transition: transform .35s cubic-bezier(.3, 1.5, .5, 1); }
+details[open] > summary > span.mi-plus { transform: rotate(135deg); }
+
+/* Pen underline: draws from the left, leaves to the right */
+.mi-pen { text-decoration: none; background: linear-gradient(currentColor 0 0) 100% 100% / 0 1.5px no-repeat; transition: background-size .4s var(--mi-ease), color .2s; }
+.mi-pen.mi-on { background-position: 0 100%; background-size: 100% 1.5px; }
+
+/* OJ colors */
+.mi { --mi-fill: #08505A; --mi-trace: #F5C842; --mi-corner: var(--color-primary); }
+.mi-fill.mi-on { color: #fff; }
+.mi-relay { --mi-chip-bg: #1A1A18; --mi-chip-fg: #F5C842; }
+.mi-tilt { --mi-chip-bg: rgba(255,255,255,.22); --mi-chip-fg: currentColor; }
+.mi-tilt.btn--outline { --mi-chip-bg: var(--color-primary-subtle); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mi, .mi *, .mi::before, .mi-sent, .mi-done { transition: none !important; animation: none !important; }
+}
